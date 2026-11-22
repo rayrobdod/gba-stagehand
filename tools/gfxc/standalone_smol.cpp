@@ -162,7 +162,7 @@ int main(int argc, char* argv[]) {
 				throw std::logic_error("Failed to compress");
 
 			outData = *compressedOpt;
-			std::vector<uint8_t> round = alg->decompress(outData, false);
+			std::vector<uint8_t> round = alg->decompress(outData, args.disassemble);
 
 			if (inData != round) {
 				throw std::logic_error(compareMismatchErrorMessage(inData, outData, round, "", ""));
