@@ -1,6 +1,5 @@
 #include "png_deserialize.hpp"
 
-#include <cstdbool>
 #include <cstdlib>
 #include <cstring>
 #include <iostream>
