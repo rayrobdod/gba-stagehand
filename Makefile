@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 #
 # SPDX-FileContributor: Antonio Niño Díaz, 2022
-# SPDX-FileContributor: Raymond Dodge, 2025
+# SPDX-FileContributor: Raymond Dodge, 2025-2026
 
 # User config
 # ===========
@@ -85,7 +85,7 @@ DMGNOTES	:= tools/dmg_notes/dmg_notes
 GBAFIX	:= tools/gbafix/gbafix
 GFXC	:= tools/gfxc/gfxc
 METADATA	:= tools/metadata/metadata
-ROMTEST	?= ../icwic/tools/mgba/mgba-rom-test
+ROMTEST	?= mgba-rom-test
 
 # Source files
 # ------------

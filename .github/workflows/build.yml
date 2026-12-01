@@ -89,4 +89,4 @@ jobs:
     - name: test (host)
       run: make -j${nproc} check_host
     - name: test
-      run: make -j${nproc} ROMTEST=mgba-rom-test check_all
+      run: make -j${nproc} check_all
