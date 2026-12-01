@@ -4,7 +4,7 @@ env:
   MGBA_VERSION: 0.10.5
 jobs:
   build-mgba:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/cache@v5
       id: cache
@@ -54,7 +54,7 @@ jobs:
         cd build
         make install
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       QT_QPA_PLATFORM: offscreen
     needs: build-mgba
